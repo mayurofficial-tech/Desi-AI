@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://desi-ai.streamlit.app/"><b>🚀 &nbsp;OPEN LIVE APP</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="PASTE_YOUR_VIDEO_LINK_HERE"><b>🎥 &nbsp;WATCH VIDEO</b></a>
+  <a href="https://youtu.be/GbdYZMxhVgo"><b>🎥 &nbsp;WATCH VIDEO</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/mayurofficial-tech/Desi-AI"><b>💻 &nbsp;SOURCE CODE</b></a>
 </p>
