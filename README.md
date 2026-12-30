@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="PASTE_YOUR_LIVE_APP_LINK_HERE"><b>🚀 &nbsp;OPEN LIVE APP</b></a>
+  <a href="https://desi-ai.streamlit.app/"><b>🚀 &nbsp;OPEN LIVE APP</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="PASTE_YOUR_VIDEO_LINK_HERE"><b>🎥 &nbsp;WATCH VIDEO</b></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
